@@ -96,6 +96,15 @@ export const translations_id = {
     "bd_game_pill3": "Kotak Persegi & Hex",
     "bd_game_pill4": "Balok Klasik + Bintang + Batu + Baja",
 
+    // Hex Drift section
+    "bd_hex_eyebrow": "Mode Hex Drift",
+    "bd_hex_title": "Dimensi yang sepenuhnya baru",
+    "bd_hex_desc": "Rasakan penggeseran balok pada kotak heksagonal 6 arah. Bentuk baris lengkap di 3 sumbu, kuasai gravitasi heksagonal, dan selesaikan 1000 level heksagonal eksklusif.",
+    "bd_hex_pill1": "Kotak 6 arah",
+    "bd_hex_pill2": "Pembersihan 3 sumbu",
+    "bd_hex_pill3": "1000 level Hex",
+    "bd_hex_pill4": "Fisika gravitasi Hex",
+
     "bd_endless_eyebrow": "Endless & Harian",
     "bd_endless_title": "Tantangan baru setiap hari",
     "bd_endless_desc": "Mode Endless memungkinkan Anda mengejar rekor di bawah gravitasi tanpa batas level. Tantangan harian diperbarui setiap hari dengan 5 tahap kesulitan yang meningkat — selesaikan semuanya untuk mendapatkan hadiah.",

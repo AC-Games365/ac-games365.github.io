@@ -96,6 +96,15 @@ export const translations_es = {
     "bd_game_pill3": "Cuadrículas cuadradas y hexagonales",
     "bd_game_pill4": "Bloques Clásicos, Estrella, Roca y Acero",
 
+    // Hex Drift section
+    "bd_hex_eyebrow": "Modo Hex Drift",
+    "bd_hex_title": "Una nueva dimensión",
+    "bd_hex_desc": "Experimenta el deslizamiento de bloques en una cuadrícula hexagonal de 6 direcciones. Forma líneas completas en 3 ejes, domina la gravedad hexagonal y resuelve 1000 niveles hexagonales exclusivos.",
+    "bd_hex_pill1": "Cuadrícula de 6 direcciones",
+    "bd_hex_pill2": "Líneas en 3 ejes",
+    "bd_hex_pill3": "1000 niveles Hex",
+    "bd_hex_pill4": "Física de gravedad Hex",
+
     // Endless & Daily section
     "bd_endless_eyebrow": "Infinito y Diario",
     "bd_endless_title": "Un nuevo desafío cada día",

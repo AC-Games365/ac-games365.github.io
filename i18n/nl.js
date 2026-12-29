@@ -96,6 +96,15 @@ export const translations_nl = {
     "bd_game_pill3": "Vierkante & Hex grids",
     "bd_game_pill4": "Classic + Star + Rock + Steel blokken",
 
+    // Hex Drift section
+    "bd_hex_eyebrow": "Hex Drift modus",
+    "bd_hex_title": "Een geheel nieuwe dimensie",
+    "bd_hex_desc": "Ervaar het schuiven van blokken op een 6-richtingen hexagonaal grid. Vorm volledige lijnen over 3 assen, beheers hex-zwaartekracht en los 1000 exclusieve hexagonale levels op.",
+    "bd_hex_pill1": "6-richtingen grid",
+    "bd_hex_pill2": "Lijnen over 3 assen",
+    "bd_hex_pill3": "1000 Hex levels",
+    "bd_hex_pill4": "Hex zwaartekracht fysica",
+
     "bd_endless_eyebrow": "Endless & Daily",
     "bd_endless_title": "Elke dag een nieuwe uitdaging",
     "bd_endless_desc": "In de Endless-modus kun je records najagen onder zwaartekracht zonder levelcap. De dagelijkse uitdaging wordt elke dag vernieuwd met 5 fasen van toenemende moeilijkheidsgraad — voltooi ze allemaal voor een beloning.",

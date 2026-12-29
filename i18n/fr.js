@@ -95,6 +95,15 @@ export const translations_fr = {
     "bd_game_pill3": "Grilles carrée & hexagonale",
     "bd_game_pill4": "Blocs Standard, Étoile, Rocher, Acier",
 
+    // Hex Drift section
+    "bd_hex_eyebrow": "Mode Hex Drift",
+    "bd_hex_title": "Une toute nouvelle dimension",
+    "bd_hex_desc": "Découvrez le glissement de blocs sur une grille hexagonale à 6 directions. Formez des lignes complètes sur 3 axes, maîtrisez la gravité hexagonale et résolvez 1000 niveaux hexagonaux exclusifs.",
+    "bd_hex_pill1": "Grille à 6 directions",
+    "bd_hex_pill2": "Lignes sur 3 axes",
+    "bd_hex_pill3": "1000 niveaux Hex",
+    "bd_hex_pill4": "Physique de gravité Hex",
+
     "bd_endless_eyebrow": "Infini & Quotidien",
     "bd_endless_title": "Un nouveau défi chaque jour",
     "bd_endless_desc": "Le mode Infini vous permet de chasser les records sous gravité sans limite de niveaux. Le défi quotidien se renouvelle chaque jour avec 5 étapes de difficulté croissante — complétez-les toutes pour une récompense.",

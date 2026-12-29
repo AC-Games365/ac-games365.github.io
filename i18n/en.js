@@ -106,6 +106,15 @@ export const translations_en = {
     "bd_game_pill3": "Square & Hex grids",
     "bd_game_pill4": "Classic + Star + Rock + Steel blocks",
 
+    // Hex Drift section
+    "bd_hex_eyebrow": "Hex Drift mode",
+    "bd_hex_title": "A whole new dimension",
+    "bd_hex_desc": "Experience block sliding on a 6-directional hexagonal grid. Form complete lines across 3 axes, master hex gravity, and solve 1000 exclusive hexagonal levels.",
+    "bd_hex_pill1": "6-directional grid",
+    "bd_hex_pill2": "3-axis line clears",
+    "bd_hex_pill3": "1000 Hex levels",
+    "bd_hex_pill4": "Hex gravity physics",
+
     // Endless & Daily section
     "bd_endless_eyebrow": "Endless & Daily",
     "bd_endless_title": "A new challenge every day",
